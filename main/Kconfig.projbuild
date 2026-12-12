@@ -175,9 +175,6 @@ choice BOARD_TYPE
     config BOARD_TYPE_BREAD_COMPACT_WIFI
         bool "Bread Compact Wi-Fi (面包板)"
         depends on IDF_TARGET_ESP32S3
-    config BOARD_TYPE_TDISPLAY_S3_CLONE
-        bool "T-Display S3 clone (NerdMiner V2, INMP441 + MAX98357A)"
-        depends on IDF_TARGET_ESP32S3
     config BOARD_TYPE_BREAD_COMPACT_WIFI_LCD
         bool "Bread Compact Wi-Fi + LCD (面包板)"
         depends on IDF_TARGET_ESP32S3
@@ -472,6 +469,9 @@ choice BOARD_TYPE
     config BOARD_TYPE_SURFER_C3_1_14TFT
         bool "Surfer C3 1.14-inch TFT"
         depends on IDF_TARGET_ESP32C3
+    config BOARD_TYPE_TDISPLAY_S3_CLONE
+        bool "T-Display S3 clone (NerdMiner V2, INMP441 + MAX98357A)"
+        depends on IDF_TARGET_ESP32S3
     config BOARD_TYPE_TAIJI_PI_S3
         bool "Taiji Pi ESP32-S3 (太极小派)"
         depends on IDF_TARGET_ESP32S3
