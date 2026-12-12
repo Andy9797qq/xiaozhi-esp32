@@ -1,0 +1,47 @@
+#ifndef _BOARD_CONFIG_H_
+#define _BOARD_CONFIG_H_
+
+#include <driver/gpio.h>
+
+#define AUDIO_INPUT_SAMPLE_RATE  16000
+#define AUDIO_OUTPUT_SAMPLE_RATE 24000
+
+//simplex i2s: separate clocks for the mic (inmp441) and the amplifier (max98357a)
+#define AUDIO_I2S_METHOD_SIMPLEX
+
+#define AUDIO_I2S_MIC_GPIO_SCK  GPIO_NUM_13
+#define AUDIO_I2S_MIC_GPIO_WS   GPIO_NUM_33
+#define AUDIO_I2S_MIC_GPIO_DIN  GPIO_NUM_12
+#define AUDIO_I2S_SPK_GPIO_BCLK GPIO_NUM_4
+#define AUDIO_I2S_SPK_GPIO_LRCK GPIO_NUM_10
+#define AUDIO_I2S_SPK_GPIO_DOUT GPIO_NUM_11
+
+#define BOOT_BUTTON_GPIO        GPIO_NUM_0
+
+//8 bit parallel (i80) st7789 170x320, pins as in the t-display s3
+#define DISPLAY_POWER_GPIO      GPIO_NUM_15
+#define DISPLAY_BACKLIGHT_GPIO  GPIO_NUM_38
+#define DISPLAY_D0   GPIO_NUM_39
+#define DISPLAY_D1   GPIO_NUM_40
+#define DISPLAY_D2   GPIO_NUM_41
+#define DISPLAY_D3   GPIO_NUM_42
+#define DISPLAY_D4   GPIO_NUM_45
+#define DISPLAY_D5   GPIO_NUM_46
+#define DISPLAY_D6   GPIO_NUM_47
+#define DISPLAY_D7   GPIO_NUM_48
+#define DISPLAY_RST  GPIO_NUM_5
+#define DISPLAY_CS   GPIO_NUM_6
+#define DISPLAY_DC   GPIO_NUM_7
+#define DISPLAY_WR   GPIO_NUM_8
+#define DISPLAY_RD   GPIO_NUM_9
+
+#define DISPLAY_WIDTH    320
+#define DISPLAY_HEIGHT   170
+#define DISPLAY_SWAP_XY  true
+#define DISPLAY_MIRROR_X false
+#define DISPLAY_MIRROR_Y true
+#define DISPLAY_INVERT_COLOR true
+#define DISPLAY_OFFSET_X 0
+#define DISPLAY_OFFSET_Y 35
+
+#endif // _BOARD_CONFIG_H_

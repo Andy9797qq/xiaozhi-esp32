@@ -1,0 +1,13 @@
+{
+    "type": "tdisplay-s3-clone",
+    "target": "esp32s3",
+    "builds": [
+        {
+            "name": "tdisplay-s3-clone",
+            "sdkconfig_append": [
+                "CONFIG_SPIRAM_MODE_QUAD=y",
+                "CONFIG_ESPTOOLPY_FLASHMODE_DIO=y"
+            ]
+        }
+    ]
+}
