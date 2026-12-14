@@ -95,6 +95,9 @@ jobs:
           if [[ "$BUILD_OPTIONS_JSON" != "null" && -n "$BUILD_OPTIONS_JSON" ]]; then
             OPTIONS+=(--build-options-json "$BUILD_OPTIONS_JSON")
           fi
+                    if [[ "$BOARD" == "tdisplay-s3-clone" ]]; then
+            OPTIONS+=(--wake-word wn9_computer_tts)
+          fi
           python scripts/build.py "$BOARD" --name "$VARIANT" "${OPTIONS[@]}"
 
       - name: Upload artifacts
